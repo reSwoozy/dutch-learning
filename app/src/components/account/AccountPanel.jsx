@@ -46,6 +46,9 @@ export default function AccountPanel({ lang = 'ru' }) {
   const testResults = data.testResults || {};
   const history = data.exerciseHistory || [];
   const recentHistory = [...history].slice(-15).reverse();
+  const lessonIds = new Set(allLessons.map((l) => l.id));
+  const topicHref = (topic) =>
+    withBase(lessonIds.has(topic) ? `/${lang}/lessons/${topic}` : `/${lang}/grammar/${topic}`);
 
   const handleReset = () => {
     if (confirm('Сбросить весь прогресс? Отменить действие нельзя.')) {
@@ -209,7 +212,7 @@ export default function AccountPanel({ lang = 'ru' }) {
                 {recentHistory.map((h, i) => (
                   <tr key={i}>
                     <td>
-                      <a href={withBase(`/${lang}/grammar/${h.topic}`)}>{h.topic}</a>
+                      <a href={topicHref(h.topic)}>{h.topic}</a>
                     </td>
                     <td>
                       {h.correct}/{h.total} ({h.total > 0 ? Math.round((h.correct / h.total) * 100) : 0}%)
