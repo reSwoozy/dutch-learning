@@ -3,14 +3,15 @@ import { useAuthStore } from '@/stores/auth.js';
 import { useProgressStore } from '@/stores/progress.js';
 import { showToast } from '@/components/ui/Toast.jsx';
 
-function normalizeAnswer(s) {
+export function normalizeAnswer(s) {
   return String(s || '')
-    .trim()
     .toLowerCase()
-    .replace(/\s+/g, ' ');
+    .replace(/[^\p{L}\p{N}\s]/gu, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
 }
 
-function expectedAnswers(item) {
+export function expectedAnswers(item) {
   if (item.answers?.length) return item.answers;
   if (item.answer) return [item.answer];
   return [];
@@ -20,12 +21,12 @@ function isOptionCorrect(item, opt) {
   return expectedAnswers(item).includes(opt);
 }
 
-function isTextCorrect(item, userAns) {
+export function isTextCorrect(item, userAns) {
   if (!userAns?.trim()) return false;
   return expectedAnswers(item).some((a) => normalizeAnswer(a) === normalizeAnswer(userAns));
 }
 
-function ExerciseItem({ item, checked, onAnswer, index, userAnswer }) {
+function ExerciseItem({ item, checked, onAnswer, index, userAnswer, overridden, onOverride }) {
   const [input, setInput] = useState('');
   const [showSample, setShowSample] = useState(false);
 
@@ -75,9 +76,9 @@ function ExerciseItem({ item, checked, onAnswer, index, userAnswer }) {
   }
 
   const textValue = userAnswer ?? input;
-  const textOk = checked && (item.answer || item.answers) && !item.options
-    ? isTextCorrect(item, textValue)
-    : null;
+  const isTextItem = !item.options && (item.answer || item.answers);
+  const rawTextOk = checked && isTextItem ? isTextCorrect(item, textValue) : null;
+  const textOk = rawTextOk === true || (isTextItem && overridden) ? true : rawTextOk;
 
   return (
     <div className="exercise-item">
@@ -140,10 +141,25 @@ function ExerciseItem({ item, checked, onAnswer, index, userAnswer }) {
         </p>
       )}
 
-      {checked && !item.options && (item.answer || item.answers) && (
+      {checked && isTextItem && (
         <p className={`exercise-feedback show ${textOk ? 'correct' : 'incorrect'}`}>
-          {textOk ? 'Верно' : `Правильный ответ: ${expectedAnswers(item).join(', ')}`}
+          {textOk
+            ? overridden && rawTextOk !== true
+              ? 'Верно (засчитано)'
+              : 'Верно'
+            : `Правильный ответ: ${expectedAnswers(item).join(', ')}`}
         </p>
+      )}
+
+      {checked && isTextItem && rawTextOk === false && !overridden && (
+        <button
+          type="button"
+          className="btn btn-ghost btn-small"
+          style={{ marginTop: '.5rem' }}
+          onClick={() => onOverride(index)}
+        >
+          Всё равно засчитать
+        </button>
       )}
 
       {checked && item.explanation && (
@@ -173,15 +189,14 @@ export default function ExerciseList({ title, items = [], topicId: topicIdProp }
   const topicId = resolveTopicId(topicIdProp);
   const [checked, setChecked] = useState(false);
   const [answers, setAnswers] = useState({});
+  const [overrides, setOverrides] = useState({});
   const [summary, setSummary] = useState(null);
 
   if (items.length === 0) return null;
 
   const canCheck = hasCheckableItems(items);
 
-  const checkAll = () => {
-    if (checked) return;
-
+  const computeResults = (ans, ovr) => {
     let correct = 0;
     let total = 0;
     let unanswered = 0;
@@ -189,7 +204,7 @@ export default function ExerciseList({ title, items = [], topicId: topicIdProp }
     items.forEach((item, i) => {
       if (item.options) {
         total++;
-        const sel = answers[i];
+        const sel = ans[i];
         if (!sel) unanswered++;
         else if (isOptionCorrect(item, sel)) correct++;
         return;
@@ -198,21 +213,36 @@ export default function ExerciseList({ title, items = [], topicId: topicIdProp }
       if (!item.answer && !item.answers) return;
 
       total++;
-      const userAns = answers[i] || '';
-      if (!userAns.trim()) unanswered++;
-      else if (isTextCorrect(item, userAns)) correct++;
+      const userAns = ans[i] || '';
+      if (!userAns.trim() && !ovr[i]) unanswered++;
+      else if (ovr[i] || isTextCorrect(item, userAns)) correct++;
     });
 
-    setChecked(true);
+    return { correct, total, unanswered };
+  };
 
-    if (total > 0) {
-      const suffix = unanswered > 0 ? ` (без ответа: ${unanswered})` : '';
-      setSummary(`${correct} из ${total} правильно${suffix}`);
-      if (topicId) {
-        recordExercise(topicId, correct, total, user);
-      }
+  const report = ({ correct, total, unanswered }, toast) => {
+    if (total === 0) return;
+    const suffix = unanswered > 0 ? ` (без ответа: ${unanswered})` : '';
+    setSummary(`${correct} из ${total} правильно${suffix}`);
+    if (topicId) {
+      recordExercise(topicId, correct, total, user);
+    }
+    if (toast) {
       showToast(`${correct} из ${total} правильно${suffix}`, correct === total ? 'success' : 'error');
     }
+  };
+
+  const checkAll = () => {
+    if (checked) return;
+    setChecked(true);
+    report(computeResults(answers, overrides), true);
+  };
+
+  const handleOverride = (index) => {
+    const nextOverrides = { ...overrides, [index]: true };
+    setOverrides(nextOverrides);
+    report(computeResults(answers, nextOverrides), false);
   };
 
   return (
@@ -225,6 +255,8 @@ export default function ExerciseList({ title, items = [], topicId: topicIdProp }
           checked={checked}
           index={i}
           userAnswer={answers[i]}
+          overridden={!!overrides[i]}
+          onOverride={handleOverride}
           onAnswer={(val) => setAnswers((prev) => ({ ...prev, [i]: val }))}
         />
       ))}

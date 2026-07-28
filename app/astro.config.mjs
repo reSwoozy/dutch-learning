@@ -27,7 +27,7 @@ function rehypeBaseLinks() {
 }
 
 export default defineConfig({
-  site: 'https://asakaze.github.io',
+  site: 'https://reswoozy.github.io',
   base,
   i18n: {
     locales: ['ru', 'en'],
