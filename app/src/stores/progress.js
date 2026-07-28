@@ -13,7 +13,7 @@ const LEGACY_KEY = 'dutch-progress';
 
 function getDefault() {
   return {
-    version: 8,
+    version: 9,
     email: '',
     name: '',
     locale: 'ru',
@@ -273,16 +273,23 @@ export const useProgressStore = create((set, get) => ({
   recordExercise(topicId, correct, total, user) {
     set((s) => {
       if (!s.data) return s;
-      let history = [
-        ...s.data.exerciseHistory,
-        { topic: topicId, correct, total, date: new Date().toISOString() },
-      ];
+      const entry = { topic: topicId, correct, total, date: new Date().toISOString() };
+      const rest = s.data.exerciseHistory.filter((h) => h.topic !== topicId);
+      let history = [...rest, entry];
       if (history.length > HISTORY_CAP) history = history.slice(-HISTORY_CAP);
+      const totals = history.reduce(
+        (acc, h) => {
+          acc.correct += h.correct;
+          acc.answered += h.total;
+          return acc;
+        },
+        { correct: 0, answered: 0 },
+      );
       const next = {
         ...s.data,
         exerciseHistory: history,
-        totalCorrect: s.data.totalCorrect + correct,
-        totalAnswered: s.data.totalAnswered + total,
+        totalCorrect: totals.correct,
+        totalAnswered: totals.answered,
       };
       updateStreak(next);
       return { data: next };
@@ -400,6 +407,17 @@ export function migrate(d, user) {
   if (d.version < 8) {
     mapProgressData(d);
     d.version = 8;
+  }
+
+  if (d.version < 9) {
+    const latestByTopic = new Map();
+    for (const h of d.exerciseHistory) {
+      latestByTopic.set(h.topic, h);
+    }
+    d.exerciseHistory = [...latestByTopic.values()];
+    d.totalCorrect = d.exerciseHistory.reduce((sum, h) => sum + h.correct, 0);
+    d.totalAnswered = d.exerciseHistory.reduce((sum, h) => sum + h.total, 0);
+    d.version = 9;
   }
 }
 

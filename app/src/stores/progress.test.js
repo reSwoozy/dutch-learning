@@ -11,7 +11,7 @@ describe('migrate', () => {
   it('fills defaults for empty object', () => {
     const d = {};
     migrate(d, null);
-    expect(d.version).toBe(8);
+    expect(d.version).toBe(9);
     expect(Array.isArray(d.lessonsCompleted)).toBe(true);
     expect(typeof d.srs).toBe('object');
   });
@@ -35,7 +35,23 @@ describe('migrate', () => {
     expect(d.vocabLevel).toBeUndefined();
     expect(d.lessonsCompleted).toEqual(['a1/01']);
     expect(d.email).toBe('a@b.c');
-    expect(d.version).toBe(8);
+    expect(d.version).toBe(9);
+  });
+
+  it('collapses exercise history to the latest entry per topic', () => {
+    const d = {
+      version: 8,
+      exerciseHistory: [
+        { topic: 'a1/01', correct: 3, total: 8, date: '2026-07-28T10:00:00Z' },
+        { topic: 'a1/01', correct: 8, total: 8, date: '2026-07-28T11:00:00Z' },
+        { topic: 'a1/02', correct: 5, total: 6, date: '2026-07-28T12:00:00Z' },
+      ],
+    };
+    migrate(d, null);
+    expect(d.exerciseHistory).toHaveLength(2);
+    expect(d.exerciseHistory.find((h) => h.topic === 'a1/01').correct).toBe(8);
+    expect(d.totalCorrect).toBe(13);
+    expect(d.totalAnswered).toBe(14);
   });
 });
 
