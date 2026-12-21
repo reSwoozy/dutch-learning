@@ -80,8 +80,8 @@ export default {
       "theme": "academic-b2"
     },
     {
-      "nl": "de theoretisch kader",
-      "ru": "теоретическая рамка",
+      "nl": "het theoretisch kader",
+      "ru": "теоретические рамки",
       "level": "B2",
       "theme": "academic-b2"
     },

@@ -641,6 +641,105 @@ a.stat-card:hover,
   flex-wrap: wrap;
 }
 
+.flashcard-session {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100dvh - var(--header-h) - 2.5rem);
+}
+
+.flashcard-session__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  margin-bottom: .65rem;
+}
+
+.flashcard-session__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+.flashcard-session__progress {
+  color: var(--text-muted);
+  font-size: .85rem;
+  margin-bottom: .35rem;
+}
+
+.flashcard-session .progress-bar {
+  margin-bottom: .55rem;
+}
+
+.flashcard-session .flashcard-container {
+  flex: 1 1 auto;
+  min-height: 220px;
+  width: 100%;
+  max-width: none;
+}
+
+.flashcard-session .flashcard {
+  width: 100%;
+  height: 100%;
+  min-height: 220px;
+}
+
+@media (max-width: 640px) {
+  .flashcard-session .flashcard-container,
+  .flashcard-session .flashcard {
+    min-height: min(48dvh, 380px);
+  }
+}
+
+@media (max-width: 640px) {
+  main.container:has(.flashcard-session) {
+    padding-top: .7rem;
+    padding-bottom: .7rem;
+  }
+
+  body:has(.flashcard-session) .site-footer {
+    display: none;
+  }
+
+  .table-scroll th,
+  .table-scroll td {
+    padding: .45rem .55rem;
+  }
+
+  .flashcard-session {
+    min-height: calc(100dvh - var(--header-h) - 1.4rem);
+    max-height: calc(100dvh - var(--header-h) - 1.4rem);
+  }
+
+  .flashcard-session__bar {
+    margin-bottom: .4rem;
+  }
+
+  .flashcard-session .flashcard-controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: .5rem;
+    margin-top: .55rem;
+    flex-wrap: nowrap;
+  }
+
+  .flashcard-session .flashcard-controls .btn {
+    min-width: 0;
+    width: 100%;
+    padding-top: .45rem;
+    padding-bottom: .45rem;
+  }
+
+  .flashcard-session .flashcard-word {
+    font-size: 1.45rem;
+  }
+
+  .flashcard-session .flashcard-face {
+    padding: 1.15rem;
+  }
+}
+
 .flashcard-controls .btn {
   min-width: 100px;
   justify-content: center;
@@ -788,15 +887,44 @@ a.stat-card:hover,
   margin: 1rem 0;
   scrollbar-width: thin;
   max-width: 100%;
+  min-width: 0;
+  width: 100%;
 }
 
 .table-scroll > table {
   margin: 0;
+  width: max-content;
+  min-width: 100%;
 }
 
-@media (max-width: 640px) {
-  .table-scroll > table {
-    min-width: max-content;
+.table-scroll th,
+.table-scroll td {
+  white-space: nowrap;
+  overflow: visible;
+  text-overflow: clip;
+}
+
+@media (max-width: 720px) {
+  .table-scroll > .vocab-table {
+    table-layout: fixed;
+    width: 42rem;
+    min-width: 42rem;
+  }
+
+  .vocab-table th:nth-child(1),
+  .vocab-table td:nth-child(1),
+  .vocab-table th:nth-child(2),
+  .vocab-table td:nth-child(2) {
+    width: 10.6rem;
+    white-space: normal;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+
+  .vocab-table th:nth-child(n+3),
+  .vocab-table td:nth-child(n+3) {
+    width: 10.4rem;
+    white-space: nowrap;
   }
 }
 

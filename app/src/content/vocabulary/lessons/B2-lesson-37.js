@@ -65,9 +65,9 @@ export default [
   },
   {
     "nl": "ondanks (dat)",
-    "ru": "несмотря на (то",
-    "example": "что)",
-    "pronunciation": "Ondanks dat het regent, gaan we toch.",
+    "ru": "несмотря на (то, что)",
+    "example": "Ondanks dat het regent, gaan we toch.",
+    "pronunciation": "ɔnˈdɑŋks",
     "level": "B2",
     "lesson": 37
   },

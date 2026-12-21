@@ -610,11 +610,6 @@ export default [
     "level": "A1"
   },
   {
-    "nl": "dag",
-    "ru": "день",
-    "level": "A1"
-  },
-  {
     "nl": "maand",
     "ru": "месяц",
     "level": "A1"
@@ -1077,11 +1072,6 @@ export default [
   {
     "nl": "zoeken",
     "ru": "искать",
-    "level": "A1"
-  },
-  {
-    "nl": "vinden",
-    "ru": "находить",
     "level": "A1"
   },
   {

@@ -416,7 +416,7 @@ export default [
   },
   {
     "nl": "stof",
-    "ru": "пыль / ткань",
+    "ru": "пыль / ткань / вещество",
     "level": "A2"
   },
   {
@@ -1382,11 +1382,6 @@ export default [
   {
     "nl": "hoofdstad",
     "ru": "столица",
-    "level": "A2"
-  },
-  {
-    "nl": "gemeente",
-    "ru": "муниципалитет",
     "level": "A2"
   },
   {
@@ -2380,11 +2375,6 @@ export default [
     "level": "A2"
   },
   {
-    "nl": "stof",
-    "ru": "ткань / вещество",
-    "level": "A2"
-  },
-  {
     "nl": "leer",
     "ru": "кожа (материал)",
     "level": "A2"
@@ -2660,7 +2650,7 @@ export default [
     "level": "A2"
   },
   {
-    "nl": "kom",
+    "nl": "de kom",
     "ru": "миска",
     "level": "A2"
   },
@@ -5517,11 +5507,6 @@ export default [
   {
     "nl": "hopen op",
     "ru": "надеяться на",
-    "level": "A2"
-  },
-  {
-    "nl": "rekening houden met",
-    "ru": "принимать в расчёт",
     "level": "A2"
   },
   {

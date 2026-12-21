@@ -25,14 +25,14 @@ export default {
       "theme": "false-friends-ru"
     },
     {
-      "nl": "de magazine",
-      "ru": "склад (НЕ \"журнал\" — это tijdschrift)",
+      "nl": "het magazine",
+      "ru": "журнал (глянцевый; НЕ склад — это magazijn)",
       "level": "B1",
       "theme": "false-friends-ru"
     },
     {
       "nl": "het magazijn",
-      "ru": "склад (иногда: журнал)",
+      "ru": "склад (НЕ журнал — это magazine/tijdschrift)",
       "level": "B1",
       "theme": "false-friends-ru"
     },
@@ -43,8 +43,8 @@ export default {
       "theme": "false-friends-ru"
     },
     {
-      "nl": "familiar",
-      "ru": "семейный / фамильярный",
+      "nl": "familiair",
+      "ru": "фамильярный, свойский (НЕ семейный — это familiaal)",
       "level": "B1",
       "theme": "false-friends-ru"
     },
@@ -253,7 +253,7 @@ export default {
       "theme": "false-friends-ru"
     },
     {
-      "nl": "de konijn",
+      "nl": "het konijn",
       "ru": "кролик (НЕ \"конь\")",
       "level": "B1",
       "theme": "false-friends-ru"
@@ -367,7 +367,7 @@ export default {
       "theme": "false-friends-ru"
     },
     {
-      "nl": "de portret",
+      "nl": "het portret",
       "ru": "портрет",
       "level": "B1",
       "theme": "false-friends-ru"

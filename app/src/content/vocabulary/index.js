@@ -1,11 +1,11 @@
 export default {
-  "totalWords": 7411,
+  "totalWords": 8888,
   "lessonsWordCount": 1667,
   "levels": {
-    "A1": 2051,
-    "A2": 2070,
-    "B1": 1953,
-    "B2": 1337
+    "A1": 3548,
+    "A2": 2058,
+    "B1": 1949,
+    "B2": 1333
   },
   "themes": [
     "frequent-words",
@@ -407,25 +407,25 @@ export default {
       {
         "id": "core-A1",
         "level": "A1",
-        "wordCount": 637,
+        "wordCount": 635,
         "file": "core/A1.json"
       },
       {
         "id": "core-A2",
         "level": "A2",
-        "wordCount": 1106,
+        "wordCount": 1103,
         "file": "core/A2.json"
       },
       {
         "id": "core-B1",
         "level": "B1",
-        "wordCount": 602,
+        "wordCount": 598,
         "file": "core/B1.json"
       },
       {
         "id": "core-B2",
         "level": "B2",
-        "wordCount": 603,
+        "wordCount": 600,
         "file": "core/B2.json"
       }
     ],
@@ -439,7 +439,7 @@ export default {
       {
         "id": "extended-B2",
         "level": "B2",
-        "wordCount": 323,
+        "wordCount": 322,
         "file": "extended/B2.json"
       }
     ],
@@ -451,10 +451,10 @@ export default {
         "level": "A1",
         "tags": [
           "частотные",
-          "субтитры",
+          "SUBTLEX-NL",
           "словарь"
         ],
-        "wordCount": 1000,
+        "wordCount": 2499,
         "file": "themes/frequent-words.json"
       },
       {
@@ -467,7 +467,7 @@ export default {
           "субтитры",
           "фразы"
         ],
-        "wordCount": 500,
+        "wordCount": 491,
         "file": "themes/frequent-phrases.json"
       },
       {

@@ -1030,7 +1030,7 @@ export default [
     "level": "B2"
   },
   {
-    "nl": "de rendement",
+    "nl": "het rendement",
     "ru": "доходность",
     "level": "B2"
   },
@@ -1362,11 +1362,6 @@ export default [
   {
     "nl": "de academische integriteit",
     "ru": "академическая честность",
-    "level": "B2"
-  },
-  {
-    "nl": "de fraude",
-    "ru": "мошенничество",
     "level": "B2"
   },
   {
@@ -1715,11 +1710,6 @@ export default [
     "level": "B2"
   },
   {
-    "nl": "het vermogen",
-    "ru": "способность, возможность",
-    "level": "B2"
-  },
-  {
     "nl": "het inzicht",
     "ru": "понимание, инсайт",
     "level": "B2"
@@ -1976,7 +1966,7 @@ export default [
   },
   {
     "nl": "minimaliseren",
-    "ru": "минимизировать",
+    "ru": "минимизировать; преуменьшать",
     "level": "B2"
   },
   {
@@ -2367,11 +2357,6 @@ export default [
   {
     "nl": "overdrijven",
     "ru": "преувеличивать",
-    "level": "B2"
-  },
-  {
-    "nl": "minimaliseren",
-    "ru": "преуменьшать",
     "level": "B2"
   },
   {

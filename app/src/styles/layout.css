@@ -178,6 +178,7 @@ body > header {
   border: 1px solid var(--border);
   background: var(--bg);
   border-radius: var(--radius);
+  overflow: visible;
   flex-direction: column;
   align-items: center;
   justify-content: center;
@@ -346,13 +347,23 @@ body > header {
     background: var(--bg-elev);
   }
 
-  .nav-burger { display: inline-flex; }
+  .nav-burger {
+    display: inline-flex;
+    border: 0;
+    background: transparent;
+  }
+
+  .nav-burger:focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 0;
+  }
 
   .nav-drawer {
     position: fixed;
     top: var(--header-h);
     right: 0;
     width: min(320px, 86vw);
+    max-width: 100%;
     height: calc(100vh - var(--header-h));
     height: calc(100dvh - var(--header-h));
     flex-direction: column;
@@ -362,6 +373,7 @@ body > header {
     padding: 1.25rem 1rem calc(2rem + env(safe-area-inset-bottom, 0px));
     background: var(--bg-elev);
     border-left: 1px solid var(--border);
+    overflow-x: hidden;
     overflow-y: auto;
     overscroll-behavior: contain;
     transform: translateX(105%);
@@ -391,8 +403,11 @@ body > header {
     margin-top: .4rem;
   }
 
-  .nav-group[open] .nav-group__trigger,
-  .nav-group .nav-group__trigger {
+  .nav-drawer .nav-group[open] .nav-group__trigger,
+  .nav-drawer .nav-group[open] .nav-group__trigger:not(.active),
+  .nav-drawer .nav-group .nav-group__trigger,
+  .nav-drawer .nav-group .nav-group__trigger:hover,
+  .nav-drawer .nav-group .nav-group__trigger.active {
     justify-content: flex-start;
     padding: .85rem .9rem .35rem;
     color: var(--text-muted);
@@ -401,6 +416,7 @@ body > header {
     text-transform: uppercase;
     letter-spacing: .08em;
     background: transparent;
+    border-radius: 0;
     cursor: default;
     pointer-events: none;
   }

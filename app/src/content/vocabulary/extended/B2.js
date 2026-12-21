@@ -756,7 +756,7 @@ export default [
   },
   {
     "nl": "de curator",
-    "ru": "конкурсный управляющий",
+    "ru": "конкурсный управляющий; куратор",
     "level": "B2"
   },
   {
@@ -1532,11 +1532,6 @@ export default [
   {
     "nl": "de illustrator",
     "ru": "иллюстратор",
-    "level": "B2"
-  },
-  {
-    "nl": "de curator",
-    "ru": "куратор (выставки)",
     "level": "B2"
   },
   {

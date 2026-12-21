@@ -357,7 +357,7 @@ export default {
       "theme": "environment"
     },
     {
-      "nl": "de To-Good-To-Go-app",
+      "nl": "de Too Good To Go-app",
       "ru": "приложение Too Good To Go",
       "level": "B1",
       "theme": "environment"
@@ -369,7 +369,7 @@ export default {
       "theme": "environment"
     },
     {
-      "nl": "de biologisch voedsel",
+      "nl": "het biologische voedsel",
       "ru": "органическое питание",
       "level": "B1",
       "theme": "environment"
@@ -381,7 +381,7 @@ export default {
       "theme": "environment"
     },
     {
-      "nl": "de plantaardig dieet",
+      "nl": "het plantaardige dieet",
       "ru": "растительная диета",
       "level": "B1",
       "theme": "environment"

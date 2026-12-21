@@ -89,9 +89,10 @@ export function loadAllVocabSets() {
       const data = mod?.default;
       const words = wordsFromArray(data?.words);
       if (words.length === 0) continue;
+      const frequent = slug === 'frequent-words' || slug === 'frequent-phrases';
       sets.push({
         id: entry.id,
-        tier: 'themes',
+        tier: frequent ? 'frequent' : 'themes',
         level: (entry.level || data?.level || '').toLowerCase(),
         title: entry.title || data?.title || slug,
         label: entry.level || data?.level || 'тема',

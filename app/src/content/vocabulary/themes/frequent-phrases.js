@@ -9,7 +9,7 @@ export default {
   "words": [
     {
       "nl": "Kom op.",
-      "ru": "Ну давай же.",
+      "ru": "Ну давай.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -21,19 +21,19 @@ export default {
     },
     {
       "nl": "Dank je.",
-      "ru": "спасибо (тебе)",
+      "ru": "Спасибо.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Wat is er?",
-      "ru": "Что такое?",
+      "ru": "Что случилось?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ik weet het niet.",
-      "ru": "Не знаю.",
+      "ru": "Я не знаю.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -45,19 +45,19 @@ export default {
     },
     {
       "nl": "Wacht even.",
-      "ru": "Подождите минуту.",
+      "ru": "Подожди минутку.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Wat is dat?",
-      "ru": "Что это такое?",
+      "ru": "Что это?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Dank u.",
-      "ru": "спасибо (Вам)",
+      "ru": "Спасибо.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -69,7 +69,7 @@ export default {
     },
     {
       "nl": "Echt waar?",
-      "ru": "Действительно и по-настоящему?",
+      "ru": "Правда?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -111,13 +111,13 @@ export default {
     },
     {
       "nl": "Kom hier.",
-      "ru": "Идите сюда.",
+      "ru": "Иди сюда.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Dat weet ik.",
-      "ru": "Я знаю это.",
+      "ru": "Я это знаю.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -129,7 +129,7 @@ export default {
     },
     {
       "nl": "Dat klopt.",
-      "ru": "Это верно.",
+      "ru": "Верно.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -141,7 +141,7 @@ export default {
     },
     {
       "nl": "Kom mee.",
-      "ru": "Пойдемте.",
+      "ru": "Пойдём со мной.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -153,7 +153,7 @@ export default {
     },
     {
       "nl": "Hoe gaat het?",
-      "ru": "Как вы?",
+      "ru": "Как дела?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -165,19 +165,19 @@ export default {
     },
     {
       "nl": "Schiet op.",
-      "ru": "Торопиться.",
+      "ru": "Поторопись.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Waar heb je het over?",
-      "ru": "О чем ты говоришь?",
+      "ru": "О чём ты говоришь?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Hou op.",
-      "ru": "Прекрати это.",
+      "ru": "Прекрати.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -189,13 +189,13 @@ export default {
     },
     {
       "nl": "Ga weg.",
-      "ru": "Уходите.",
+      "ru": "Уходи.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Dank je wel.",
-      "ru": "Спасибо",
+      "ru": "Большое спасибо.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -207,55 +207,55 @@ export default {
     },
     {
       "nl": "Laten we gaan.",
-      "ru": "Пойдём!",
+      "ru": "Пойдём.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Is dat zo?",
-      "ru": "Это так?",
+      "ru": "Неужели?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Alles goed?",
-      "ru": "Все в порядке?",
+      "ru": "Всё хорошо?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Tot ziens.",
-      "ru": "до свидания",
+      "ru": "До свидания.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "We gaan.",
-      "ru": "Пойдем.",
+      "ru": "Мы уходим.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Goed zo.",
-      "ru": "Отличная работа.",
+      "ru": "Молодец.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Goed dan.",
-      "ru": "Хорошо, тогда.",
+      "ru": "Ну ладно.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Niet doen.",
-      "ru": "Не.",
+      "ru": "Не делай этого.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ja, meneer.",
-      "ru": "Да, сэр.",
+      "ru": "Да, господин.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -267,19 +267,19 @@ export default {
     },
     {
       "nl": "Kom binnen.",
-      "ru": "Войдите.",
+      "ru": "Входи.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ik moet gaan.",
-      "ru": "Я должен идти.",
+      "ru": "Мне пора.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Het is goed.",
-      "ru": "Все нормально.",
+      "ru": "Всё нормально.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -297,13 +297,13 @@ export default {
     },
     {
       "nl": "Nog niet.",
-      "ru": "ещё не",
+      "ru": "Ещё нет.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Waar ga je heen?",
-      "ru": "Куда ты идешь?",
+      "ru": "Куда ты идёшь?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -327,7 +327,7 @@ export default {
     },
     {
       "nl": "Graag gedaan.",
-      "ru": "Пожалуйста (не за что)",
+      "ru": "Не за что.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -345,7 +345,7 @@ export default {
     },
     {
       "nl": "Zeker weten.",
-      "ru": "точно знать",
+      "ru": "Точно.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -381,37 +381,37 @@ export default {
     },
     {
       "nl": "Dat weet ik niet.",
-      "ru": "Я не знаю.",
+      "ru": "Я этого не знаю.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Weet ik.",
-      "ru": "Я знаю.",
+      "ru": "Знаю.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "O ja?",
-      "ru": "О, да?",
+      "ru": "Да ну?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Hoe bedoel je?",
-      "ru": "Что ты имеешь в виду?",
+      "ru": "Как это понимать?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Wat dan?",
-      "ru": "Что тогда?",
+      "ru": "Ну и что тогда?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Weet ik niet.",
-      "ru": "Я не знаю.",
+      "ru": "Не знаю.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -423,7 +423,7 @@ export default {
     },
     {
       "nl": "Help me.",
-      "ru": "Помоги мне!",
+      "ru": "Помоги мне.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -447,7 +447,7 @@ export default {
     },
     {
       "nl": "Wat is het?",
-      "ru": "Что это такое?",
+      "ru": "Что это?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -471,37 +471,37 @@ export default {
     },
     {
       "nl": "Ga je gang.",
-      "ru": "Вперед, продолжать.",
+      "ru": "Давай, продолжай.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Rustig maar.",
-      "ru": "Успокоиться.",
+      "ru": "Спокойно.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Natuurlijk niet.",
-      "ru": "Конечно, нет.",
+      "ru": "Конечно нет.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Heel goed.",
-      "ru": "Очень хороший.",
+      "ru": "Очень хорошо.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Weet je het zeker?",
-      "ru": "Вы уверены?",
+      "ru": "Ты уверен?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Hoe weet je dat?",
-      "ru": "Откуда вы знаете?",
+      "ru": "Откуда ты это знаешь?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -513,49 +513,49 @@ export default {
     },
     {
       "nl": "Dat is het.",
-      "ru": "Вот и все.",
+      "ru": "Вот именно.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Oh, mijn God.",
-      "ru": "Боже мой.",
+      "ru": "О боже.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Rustig aan.",
-      "ru": "спокойно",
+      "ru": "Полегче.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Zie je?",
-      "ru": "Видеть?",
+      "ru": "Видишь?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Sta op.",
-      "ru": "Вставай!",
+      "ru": "Вставай.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Excuseer me.",
-      "ru": "Простите",
+      "ru": "Извините.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Dat kan niet.",
-      "ru": "Это невозможно.",
+      "ru": "Этого не может быть.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Daar gaan we.",
-      "ru": "Вот так.",
+      "ru": "Ну вот, начинается.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -567,7 +567,7 @@ export default {
     },
     {
       "nl": "Ik ook niet.",
-      "ru": "И я нет.",
+      "ru": "Я тоже нет.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -579,7 +579,7 @@ export default {
     },
     {
       "nl": "Kijk uit.",
-      "ru": "Берегись!",
+      "ru": "Осторожно.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -591,7 +591,7 @@ export default {
     },
     {
       "nl": "Dat is goed.",
-      "ru": "Отлично.",
+      "ru": "Хорошо.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -603,19 +603,19 @@ export default {
     },
     {
       "nl": "Helemaal niet.",
-      "ru": "совсем не",
+      "ru": "Вовсе нет.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ik snap het.",
-      "ru": "Я понимаю.",
+      "ru": "Понял.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Wat denk je?",
-      "ru": "Что вы думаете?",
+      "ru": "Как ты думаешь?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -639,13 +639,13 @@ export default {
     },
     {
       "nl": "Wat heb je gedaan?",
-      "ru": "Что вы наделали?",
+      "ru": "Что ты сделал?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Dank u wel.",
-      "ru": "Спасибо.",
+      "ru": "Большое спасибо.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -663,19 +663,19 @@ export default {
     },
     {
       "nl": "Ben je gek?",
-      "ru": "Вы с ума сошли?",
+      "ru": "Ты с ума сошёл?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "O, ja.",
-      "ru": "О, да.",
+      "ru": "А, да.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "We moeten gaan.",
-      "ru": "Нам пора идти.",
+      "ru": "Нам пора.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -687,37 +687,31 @@ export default {
     },
     {
       "nl": "Wat ga je doen?",
-      "ru": "Чем ты планируешь заняться?",
+      "ru": "Что ты собираешься делать?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ga door.",
-      "ru": "Продолжать.",
+      "ru": "Продолжай.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Alles in orde?",
-      "ru": "Все в порядке?",
+      "ru": "Всё в порядке?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Het is al goed.",
-      "ru": "Все нормально.",
-      "level": "A2",
-      "theme": "frequent-phrases"
-    },
-    {
-      "nl": "Hou je mond.",
-      "ru": "Замолчи.",
+      "ru": "Всё уже нормально.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Wacht eens even.",
-      "ru": "Подождите минуту.",
+      "ru": "Подожди-ка.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -729,13 +723,13 @@ export default {
     },
     {
       "nl": "Het spijt me zo.",
-      "ru": "Мне очень жаль.",
+      "ru": "Мне так жаль.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Dat meen je niet.",
-      "ru": "Вы не это имеете в виду.",
+      "ru": "Ты шутишь.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -747,7 +741,7 @@ export default {
     },
     {
       "nl": "Dat kan ik niet.",
-      "ru": "Я не могу этого сделать.",
+      "ru": "Я этого не могу.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -759,7 +753,7 @@ export default {
     },
     {
       "nl": "Hij is dood.",
-      "ru": "Он мертв.",
+      "ru": "Он мёртв.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -770,14 +764,8 @@ export default {
       "theme": "frequent-phrases"
     },
     {
-      "nl": "Hou je kop.",
-      "ru": "Замолчи.",
-      "level": "A2",
-      "theme": "frequent-phrases"
-    },
-    {
       "nl": "Ga maar.",
-      "ru": "Вперед, продолжать.",
+      "ru": "Иди.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -789,25 +777,25 @@ export default {
     },
     {
       "nl": "Meen je dat?",
-      "ru": "Ты серьезно?",
+      "ru": "Ты серьёзно?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Dat is alles.",
-      "ru": "Вот и все.",
+      "ru": "Это всё.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ik meen het.",
-      "ru": "Я серьезно.",
+      "ru": "Я серьёзно.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ik niet.",
-      "ru": "Не я.",
+      "ru": "Я нет.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -837,7 +825,7 @@ export default {
     },
     {
       "nl": "Het is in orde.",
-      "ru": "Все нормально.",
+      "ru": "Всё в порядке.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -849,7 +837,7 @@ export default {
     },
     {
       "nl": "Weet je?",
-      "ru": "Ты знаешь?",
+      "ru": "Знаешь?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -867,7 +855,7 @@ export default {
     },
     {
       "nl": "Ik wel.",
-      "ru": "Я делаю.",
+      "ru": "А я да.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -885,43 +873,43 @@ export default {
     },
     {
       "nl": "Wat zei je?",
-      "ru": "Что вы сказали?",
+      "ru": "Что ты сказал?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Het is voorbij.",
-      "ru": "Все кончено.",
+      "ru": "Всё кончено.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ja, hoor.",
-      "ru": "Конечно.",
+      "ru": "Да, конечно.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Niet te geloven.",
-      "ru": "Невероятный.",
+      "ru": "Невероятно.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Het komt wel goed.",
-      "ru": "Все будет хорошо.",
+      "ru": "Всё будет хорошо.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Het is oké.",
-      "ru": "Все нормально.",
+      "ru": "Всё нормально.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Mooi zo.",
-      "ru": "Хороший.",
+      "ru": "Отлично.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -933,7 +921,7 @@ export default {
     },
     {
       "nl": "Dat is geweldig.",
-      "ru": "Замечательно.",
+      "ru": "Это замечательно.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -945,13 +933,7 @@ export default {
     },
     {
       "nl": "Wat moet ik doen?",
-      "ru": "Что я должен делать?",
-      "level": "A2",
-      "theme": "frequent-phrases"
-    },
-    {
-      "nl": "Kop dicht.",
-      "ru": "Замолчи.",
+      "ru": "Что мне делать?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -962,26 +944,20 @@ export default {
       "theme": "frequent-phrases"
     },
     {
-      "nl": "Rot op.",
-      "ru": "Отвали.",
-      "level": "A2",
-      "theme": "frequent-phrases"
-    },
-    {
       "nl": "Zie je wel?",
-      "ru": "Видеть?",
+      "ru": "Вот видишь?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Kom maar.",
-      "ru": "Ну давай же.",
+      "ru": "Иди сюда.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Toe maar.",
-      "ru": "Вперед, продолжать.",
+      "ru": "Давай.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -993,25 +969,19 @@ export default {
     },
     {
       "nl": "Blijf hier.",
-      "ru": "Оставайся здесь.",
+      "ru": "Останься здесь.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "En dan?",
-      "ru": "А потом?",
+      "ru": "И что потом?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Wat zeg je?",
-      "ru": "Что вы говорите?",
-      "level": "A2",
-      "theme": "frequent-phrases"
-    },
-    {
-      "nl": "Ja, sir.",
-      "ru": "Да, сэр.",
+      "ru": "Что ты говоришь?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1029,7 +999,7 @@ export default {
     },
     {
       "nl": "Oh, nee.",
-      "ru": "О, нет.",
+      "ru": "О нет.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1071,37 +1041,37 @@ export default {
     },
     {
       "nl": "Kan ik u helpen?",
-      "ru": "Я могу вам помочь?",
+      "ru": "Могу я вам помочь?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Blijf staan.",
-      "ru": "Стойте спокойно.",
+      "ru": "Стой на месте.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Doe ik.",
-      "ru": "Я делаю.",
+      "ru": "Сделаю.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Hoe dan?",
-      "ru": "Как?",
+      "ru": "Как же?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Mag ik?",
-      "ru": "Могу ли я?",
+      "ru": "Можно?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Pas op.",
-      "ru": "Присматривать за.",
+      "ru": "Осторожно.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1113,121 +1083,121 @@ export default {
     },
     {
       "nl": "En nu?",
-      "ru": "А сейчас?",
+      "ru": "А теперь?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "O, nee.",
-      "ru": "О, нет.",
+      "ru": "О нет.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Stap in.",
-      "ru": "Залезай.",
+      "ru": "Садись.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ja, dat klopt.",
-      "ru": "Да, это так.",
+      "ru": "Да, верно.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Wat doe je nou?",
-      "ru": "Что ты сейчас делаешь?",
+      "ru": "Что ты делаешь?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Maakt niet uit.",
-      "ru": "Не имеет значения.",
+      "ru": "Неважно.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Zeg het maar.",
-      "ru": "Просто скажи слово.",
+      "ru": "Говори.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ik denk het niet.",
-      "ru": "Я так не думаю.",
+      "ru": "Не думаю.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Natuurlijk wel.",
-      "ru": "Конечно.",
+      "ru": "Конечно да.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Hoe gaat het met je?",
-      "ru": "Как вы?",
+      "ru": "Как ты?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ben je klaar?",
-      "ru": "Вы готовы?",
+      "ru": "Ты готов?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ik heb geen idee.",
-      "ru": "Не имею представления.",
+      "ru": "Понятия не имею.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Niet schieten.",
-      "ru": "Не стреляйте.",
+      "ru": "Не стреляй.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Het komt goed.",
-      "ru": "Все будет хорошо.",
+      "ru": "Всё будет хорошо.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Kijk eens.",
-      "ru": "Смотреть.",
+      "ru": "Посмотри-ка.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Geen zorgen.",
-      "ru": "Без проблем.",
+      "ru": "Не беспокойся.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Waar gaan we heen?",
-      "ru": "Куда мы идем?",
+      "ru": "Куда мы идём?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Oh, God.",
-      "ru": "О Боже.",
+      "ru": "О боже.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Hoe voel je je?",
-      "ru": "Как вы себя чувствуете?",
+      "ru": "Как ты себя чувствуешь?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Toe nou.",
-      "ru": "Ну давай же.",
+      "ru": "Ну давай.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1245,7 +1215,7 @@ export default {
     },
     {
       "nl": "Geef hier.",
-      "ru": "Дайте сюда.",
+      "ru": "Дай сюда.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1257,7 +1227,7 @@ export default {
     },
     {
       "nl": "Gaat het wel?",
-      "ru": "Ты в порядке?",
+      "ru": "Ты точно в порядке?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1275,13 +1245,13 @@ export default {
     },
     {
       "nl": "Ik heb het.",
-      "ru": "Я понял.",
+      "ru": "Понял; у меня есть.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Is dat alles?",
-      "ru": "Это все?",
+      "ru": "Это всё?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1299,37 +1269,37 @@ export default {
     },
     {
       "nl": "Ik ga.",
-      "ru": "Я иду.",
+      "ru": "Я пошёл.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Niet meer.",
-      "ru": "больше не",
+      "ru": "Больше нет.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Aan de kant.",
-      "ru": "На стороне.",
+      "ru": "В сторону.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Geeft niet.",
-      "ru": "Это не имеет значения.",
+      "ru": "Ничего страшного.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Te gek.",
-      "ru": "Сумасшедший.",
+      "ru": "Круто.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ja, mevrouw.",
-      "ru": "Да, мэм.",
+      "ru": "Да, госпожа.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1341,85 +1311,85 @@ export default {
     },
     {
       "nl": "Hou vol.",
-      "ru": "Держись там.",
+      "ru": "Держись.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Dat beloof ik.",
-      "ru": "Я обещаю.",
+      "ru": "Обещаю.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Is alles in orde?",
-      "ru": "Все ли в порядке?",
+      "ru": "Всё ли в порядке?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "We moeten hier weg.",
-      "ru": "Нам нужно выбраться отсюда.",
+      "ru": "Нам нужно уходить.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ik wist het.",
-      "ru": "Я знал это.",
+      "ru": "Я так и знал.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Veel plezier.",
-      "ru": "приятно провести время",
+      "ru": "Хорошо провести время.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Alles komt goed.",
-      "ru": "Все будет хорошо.",
+      "ru": "Всё будет хорошо.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Snap je?",
-      "ru": "Понятно?",
+      "ru": "Понял?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Weet je dat zeker?",
-      "ru": "Вы уверены?",
+      "ru": "Ты в этом уверен?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Wat heb je?",
-      "ru": "Что у тебя есть?",
+      "ru": "Что у тебя?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Wat bedoel je daarmee?",
-      "ru": "Что ты имеешь в виду?",
+      "ru": "Что ты этим хочешь сказать?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ben je gek geworden?",
-      "ru": "Ты сошел с ума?",
+      "ru": "Ты с ума сошёл?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ik heb hem.",
-      "ru": "Он у меня есть.",
+      "ru": "Он у меня.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Wie bent u?",
-      "ru": "Кто ты?",
+      "ru": "Кто вы?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1437,13 +1407,13 @@ export default {
     },
     {
       "nl": "Je had gelijk.",
-      "ru": "Вы были правы.",
+      "ru": "Ты был прав.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ik denk het wel.",
-      "ru": "Я так думаю.",
+      "ru": "Думаю, да.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1455,43 +1425,37 @@ export default {
     },
     {
       "nl": "Geloof me.",
-      "ru": "Поверьте мне.",
+      "ru": "Поверь мне.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Doe open.",
-      "ru": "Откройтесь.",
+      "ru": "Открой.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Dat weet je.",
-      "ru": "Вы это знаете.",
-      "level": "A2",
-      "theme": "frequent-phrases"
-    },
-    {
-      "nl": "Jezus Christus.",
-      "ru": "Иисус Христос.",
+      "ru": "Ты это знаешь.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Hoe is het?",
-      "ru": "Как вы?",
+      "ru": "Как дела?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Nee, meneer.",
-      "ru": "Нет, сэр.",
+      "ru": "Нет, господин.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Kijk maar.",
-      "ru": "Просто посмотрите.",
+      "ru": "Смотри.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1509,13 +1473,13 @@ export default {
     },
     {
       "nl": "Blijf van me af.",
-      "ru": "Не прикасайся ко мне.",
+      "ru": "Не трогай меня.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Kijk eens aan.",
-      "ru": "Посмотрите на это.",
+      "ru": "Надо же.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1527,31 +1491,31 @@ export default {
     },
     {
       "nl": "Dat hoeft niet.",
-      "ru": "В этом нет необходимости.",
+      "ru": "Не нужно.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ik beloof het.",
-      "ru": "Я обещаю.",
+      "ru": "Обещаю.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Dat doe ik niet.",
-      "ru": "Я этого не делаю.",
+      "ru": "Я этого не сделаю.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Kom nou.",
-      "ru": "Ну давай же.",
+      "ru": "Ну же.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Begrijp je dat?",
-      "ru": "Вы это понимаете?",
+      "ru": "Ты это понимаешь?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1569,19 +1533,19 @@ export default {
     },
     {
       "nl": "Het geeft niet.",
-      "ru": "Это не имеет значения.",
+      "ru": "Ничего страшного.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Daar ben je.",
-      "ru": "Вот и вы.",
+      "ru": "Вот ты где.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "O nee.",
-      "ru": "О, нет.",
+      "ru": "О нет.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1593,13 +1557,13 @@ export default {
     },
     {
       "nl": "Waar ga je naartoe?",
-      "ru": "Куда ты идешь?",
+      "ru": "Куда ты идёшь?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Absoluut niet.",
-      "ru": "Абсолютно нет.",
+      "ru": "Ни в коем случае.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1611,7 +1575,7 @@ export default {
     },
     {
       "nl": "Toch wel.",
-      "ru": "В любом случае.",
+      "ru": "А вот и да.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1623,31 +1587,31 @@ export default {
     },
     {
       "nl": "Het gaat wel.",
-      "ru": "Я в порядке.",
+      "ru": "Нормально.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Wakker worden.",
-      "ru": "просыпаться",
+      "ru": "Просыпайся.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Waar ben je mee bezig?",
-      "ru": "Что ты делаешь?",
+      "ru": "Чем ты занят?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Alles goed met je?",
-      "ru": "Ты в порядке?",
+      "ru": "У тебя всё хорошо?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ik heb je.",
-      "ru": "Понял тебя.",
+      "ru": "Попался.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1659,19 +1623,19 @@ export default {
     },
     {
       "nl": "Ik zweer het.",
-      "ru": "Я клянусь.",
+      "ru": "Клянусь.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Is alles goed?",
-      "ru": "Все ли в порядке?",
+      "ru": "Всё хорошо?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Hoor je dat?",
-      "ru": "Ты это слышишь?",
+      "ru": "Слышишь?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1683,13 +1647,13 @@ export default {
     },
     {
       "nl": "Hier is het.",
-      "ru": "Вот.",
+      "ru": "Вот оно.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ik moet weg.",
-      "ru": "Я должен идти.",
+      "ru": "Мне нужно идти.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1701,19 +1665,19 @@ export default {
     },
     {
       "nl": "Wat krijgen we nou?",
-      "ru": "Что мы получаем сейчас?",
+      "ru": "Это ещё что?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Blijf daar.",
-      "ru": "Оставайся там.",
+      "ru": "Останься там.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Weet je nog?",
-      "ru": "Помнить?",
+      "ru": "Помнишь?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1725,13 +1689,13 @@ export default {
     },
     {
       "nl": "Ja, inderdaad.",
-      "ru": "Да, действительно.",
+      "ru": "Да, именно.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Pak aan.",
-      "ru": "Возьми это.",
+      "ru": "Держи.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1743,55 +1707,55 @@ export default {
     },
     {
       "nl": "Dat doe ik.",
-      "ru": "Я делаю.",
+      "ru": "Я так и сделаю.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ja hoor.",
-      "ru": "да, конечно",
+      "ru": "Да, конечно.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Waar was je?",
-      "ru": "Где вы были?",
+      "ru": "Где ты был?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Nog een keer.",
-      "ru": "Снова.",
+      "ru": "Ещё раз.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Hij is weg.",
-      "ru": "Он ушел.",
+      "ru": "Он ушёл.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Denk je?",
-      "ru": "Вы думаете?",
+      "ru": "Думаешь?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Dat dacht ik al.",
-      "ru": "Вот что я думал.",
+      "ru": "Я так и думал.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ik weet 't.",
-      "ru": "Я знаю.",
+      "ru": "Знаю.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "We zijn er.",
-      "ru": "Мы здесь.",
+      "ru": "Мы на месте.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1803,7 +1767,7 @@ export default {
     },
     {
       "nl": "Begrijp je?",
-      "ru": "Вы понимаете?",
+      "ru": "Понимаешь?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1827,43 +1791,43 @@ export default {
     },
     {
       "nl": "Dat is het niet.",
-      "ru": "Это не.",
+      "ru": "Дело не в этом.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ik ben bang.",
-      "ru": "Я боюсь.",
+      "ru": "Мне страшно.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Let op.",
-      "ru": "внимание!",
+      "ru": "Внимание.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Tot straks.",
-      "ru": "Увидимся позже.",
+      "ru": "До скорого.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Je liegt.",
-      "ru": "Ты лжешь.",
+      "ru": "Ты врёшь.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ben je er klaar voor?",
-      "ru": "Вы готовы?",
+      "ru": "Ты готов?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "O, mijn god.",
-      "ru": "Боже мой.",
+      "ru": "О боже.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1881,7 +1845,7 @@ export default {
     },
     {
       "nl": "Dat is mooi.",
-      "ru": "Это мило.",
+      "ru": "Это красиво.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1899,7 +1863,7 @@ export default {
     },
     {
       "nl": "Wat is het probleem?",
-      "ru": "В чем проблема?",
+      "ru": "В чём проблема?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1917,7 +1881,7 @@ export default {
     },
     {
       "nl": "Is er iets?",
-      "ru": "Что-то не так?",
+      "ru": "Что-то случилось?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1929,7 +1893,7 @@ export default {
     },
     {
       "nl": "In orde.",
-      "ru": "Все в порядке.",
+      "ru": "В порядке.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1941,7 +1905,7 @@ export default {
     },
     {
       "nl": "Vergeet het maar.",
-      "ru": "Забудь это.",
+      "ru": "Забудь.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1953,25 +1917,25 @@ export default {
     },
     {
       "nl": "Dat was het.",
-      "ru": "Вот и все.",
+      "ru": "Вот и всё.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Weet ik veel.",
-      "ru": "Я знаю много.",
+      "ru": "Понятия не имею.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Oh ja?",
-      "ru": "Ах, да?",
+      "ru": "Да ну?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ik denk het.",
-      "ru": "Я так думаю.",
+      "ru": "Думаю, да.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -1983,37 +1947,31 @@ export default {
     },
     {
       "nl": "Ga verder.",
-      "ru": "Продолжать.",
+      "ru": "Продолжай.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Kom maar op.",
-      "ru": "Ну давай же.",
+      "ru": "Ну давай.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Wat is er mis?",
-      "ru": "В чем дело?",
+      "ru": "Что не так?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Met mij.",
-      "ru": "Со мной.",
-      "level": "A2",
-      "theme": "frequent-phrases"
-    },
-    {
-      "nl": "Val dood.",
-      "ru": "Упади замертво.",
+      "ru": "Со мной всё хорошо.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Kom, we gaan.",
-      "ru": "Давай, пойдем.",
+      "ru": "Пойдём.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2025,7 +1983,7 @@ export default {
     },
     {
       "nl": "Stop ermee.",
-      "ru": "Прекрати это.",
+      "ru": "Прекрати.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2037,61 +1995,61 @@ export default {
     },
     {
       "nl": "Waarom doe je dit?",
-      "ru": "Почему ты это делаешь?",
+      "ru": "Зачем ты это делаешь?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Laat los.",
-      "ru": "Отпустить.",
+      "ru": "Отпусти.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Wat doen we nu?",
-      "ru": "Что нам делать сейчас?",
+      "ru": "Что будем делать?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Op de grond.",
-      "ru": "На земле.",
+      "ru": "На пол.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Nou en of.",
-      "ru": "Ну и что.",
+      "ru": "Ещё бы.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Hoe laat is het?",
-      "ru": "Который сейчас час?",
+      "ru": "Который час?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Klinkt goed.",
-      "ru": "Звучит отлично.",
+      "ru": "Звучит хорошо.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Jij niet.",
-      "ru": "Не ты.",
+      "ru": "Ты нет.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Nee, dat is het niet.",
-      "ru": "Нет, это не так.",
+      "ru": "Нет, дело не в этом.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Leuk je te ontmoeten.",
-      "ru": "Рад встрече.",
+      "ru": "Приятно познакомиться.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2109,43 +2067,43 @@ export default {
     },
     {
       "nl": "Uit de weg.",
-      "ru": "В стороне.",
+      "ru": "С дороги.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Pak hem.",
-      "ru": "Возьмите его.",
+      "ru": "Хватай его.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Geef antwoord.",
-      "ru": "Ответьте мне.",
+      "ru": "Ответь.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Vergeet het.",
-      "ru": "Забудь это.",
+      "ru": "Забудь.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Wat vind je ervan?",
-      "ru": "Что вы думаете?",
+      "ru": "Что ты об этом думаешь?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Dat is zo.",
-      "ru": "Это правда.",
+      "ru": "Это так.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Zie je dat?",
-      "ru": "Вы это видите?",
+      "ru": "Видишь это?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2157,13 +2115,13 @@ export default {
     },
     {
       "nl": "Zeg het.",
-      "ru": "Скажи!",
+      "ru": "Скажи.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ga terug.",
-      "ru": "Возвращаться.",
+      "ru": "Вернись.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2175,25 +2133,25 @@ export default {
     },
     {
       "nl": "Vertrouw me.",
-      "ru": "Поверьте мне.",
+      "ru": "Доверься мне.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ik heb je hulp nodig.",
-      "ru": "Мне нужна ваша помощь.",
+      "ru": "Мне нужна твоя помощь.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Doe maar.",
-      "ru": "Вперед, продолжать.",
+      "ru": "Давай.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Niks aan de hand.",
-      "ru": "Не о чем беспокоиться.",
+      "ru": "Ничего страшного.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2205,19 +2163,19 @@ export default {
     },
     {
       "nl": "Meer niet.",
-      "ru": "Вот и все.",
+      "ru": "И всё.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Kom op, man.",
-      "ru": "Давай, чувак.",
+      "ru": "Давай же.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Raak me niet aan.",
-      "ru": "Не прикасайся ко мне.",
+      "ru": "Не трогай меня.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2229,7 +2187,7 @@ export default {
     },
     {
       "nl": "Tot morgen.",
-      "ru": "до завтра",
+      "ru": "До завтра.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2241,7 +2199,7 @@ export default {
     },
     {
       "nl": "Ik kan het niet geloven.",
-      "ru": "Я не могу в это поверить.",
+      "ru": "Не могу поверить.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2259,43 +2217,43 @@ export default {
     },
     {
       "nl": "Naar binnen.",
-      "ru": "Внутри.",
+      "ru": "Внутрь.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ga liggen.",
-      "ru": "Лечь.",
+      "ru": "Ложись.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Reken maar.",
-      "ru": "Держу пари.",
+      "ru": "Ещё бы.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Dat gaat niet.",
-      "ru": "Это невозможно.",
+      "ru": "Так не получится.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ik ben klaar.",
-      "ru": "Я задолбался.",
+      "ru": "Я готов.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Je begrijpt het niet.",
-      "ru": "Вы не понимаете.",
+      "ru": "Ты не понимаешь.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Geen beweging.",
-      "ru": "Никакого движения.",
+      "ru": "Не двигаться.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2307,13 +2265,13 @@ export default {
     },
     {
       "nl": "Dat zal ik doen.",
-      "ru": "Я буду.",
+      "ru": "Я так и сделаю.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Je weet wel.",
-      "ru": "Ты знаешь.",
+      "ru": "Ну ты понимаешь.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2325,7 +2283,7 @@ export default {
     },
     {
       "nl": "Wat denk jij?",
-      "ru": "Что вы думаете?",
+      "ru": "А ты как думаешь?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2337,25 +2295,25 @@ export default {
     },
     {
       "nl": "Te laat.",
-      "ru": "с опозданием",
+      "ru": "Слишком поздно.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ik hoop het.",
-      "ru": "Я надеюсь, что это так.",
+      "ru": "Надеюсь.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Wat gaan we doen?",
-      "ru": "Что мы собираемся делать?",
+      "ru": "Что будем делать?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "We zijn er bijna.",
-      "ru": "Мы почти у цели.",
+      "ru": "Мы почти на месте.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2367,13 +2325,13 @@ export default {
     },
     {
       "nl": "Klopt dat?",
-      "ru": "Это правильно?",
+      "ru": "Это верно?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Volg mij.",
-      "ru": "Подписывайтесь на меня.",
+      "ru": "Следуй за мной.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2391,7 +2349,7 @@ export default {
     },
     {
       "nl": "Alles oké?",
-      "ru": "Все в порядке?",
+      "ru": "Всё нормально?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2409,7 +2367,7 @@ export default {
     },
     {
       "nl": "Laat me raden.",
-      "ru": "Позвольте мне угадать.",
+      "ru": "Дай угадаю.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2421,13 +2379,13 @@ export default {
     },
     {
       "nl": "Oké dan.",
-      "ru": "Хорошо, тогда.",
+      "ru": "Ну ладно.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Krijg nou wat.",
-      "ru": "Теперь возьми немного.",
+      "ru": "Ничего себе.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2439,7 +2397,7 @@ export default {
     },
     {
       "nl": "Hoe gaat ie?",
-      "ru": "Как вы?",
+      "ru": "Как дела?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2451,13 +2409,13 @@ export default {
     },
     {
       "nl": "Dat denk ik niet.",
-      "ru": "Я так не думаю.",
+      "ru": "Не думаю.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Maak dat je wegkomt.",
-      "ru": "Убирайся отсюда.",
+      "ru": "Убирайся.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2469,7 +2427,7 @@ export default {
     },
     {
       "nl": "Dit is het.",
-      "ru": "Вот и все.",
+      "ru": "Вот оно.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2481,31 +2439,31 @@ export default {
     },
     {
       "nl": "Het maakt niet uit.",
-      "ru": "Это не имеет значения.",
+      "ru": "Неважно.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "En toen?",
-      "ru": "А потом?",
+      "ru": "И что потом?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Hoe gaat 't?",
-      "ru": "Как вы?",
+      "ru": "Как дела?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Het gaat goed.",
-      "ru": "Все идет хорошо.",
+      "ru": "Всё хорошо.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Zag je dat?",
-      "ru": "Вы это видели?",
+      "ru": "Ты это видел?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2517,25 +2475,25 @@ export default {
     },
     {
       "nl": "Zeg dat wel.",
-      "ru": "Скажи это.",
+      "ru": "Вот именно.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Moet je zien.",
-      "ru": "Вы должны увидеть.",
+      "ru": "Ты только посмотри.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Dat is genoeg.",
-      "ru": "Этого достаточно.",
+      "ru": "Хватит.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Wacht eens.",
-      "ru": "Подождите минуту.",
+      "ru": "Подожди-ка.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2553,31 +2511,31 @@ export default {
     },
     {
       "nl": "Ga van me af.",
-      "ru": "Отойди от меня.",
+      "ru": "Отстань от меня.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Geen dank.",
-      "ru": "Не упоминай об этом.",
+      "ru": "Не за что.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Alles is in orde.",
-      "ru": "Всё хорошо.",
+      "ru": "Всё в порядке.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Het is prachtig.",
-      "ru": "Это красиво.",
+      "ru": "Это прекрасно.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Nee, nog niet.",
-      "ru": "Нет, еще нет.",
+      "ru": "Нет, ещё нет.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2589,19 +2547,19 @@ export default {
     },
     {
       "nl": "Excuseer mij.",
-      "ru": "Прошу прощения.",
+      "ru": "Извините.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ik doe het wel.",
-      "ru": "Я сделаю это.",
+      "ru": "Я сделаю.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ik kom.",
-      "ru": "Я иду.",
+      "ru": "Иду.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2619,49 +2577,49 @@ export default {
     },
     {
       "nl": "Heb je honger?",
-      "ru": "Вы голодны?",
+      "ru": "Ты голоден?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Is daar iemand?",
-      "ru": "Есть кто-нибудь здесь?",
+      "ru": "Там кто-нибудь есть?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Nu wel.",
-      "ru": "Теперь это так.",
+      "ru": "Теперь да.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Laat eens zien.",
-      "ru": "Давайте посмотрим.",
+      "ru": "Покажи-ка.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Zal ik doen.",
-      "ru": "Я буду.",
+      "ru": "Сделаю.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Tot later.",
-      "ru": "Увидимся позже.",
+      "ru": "До скорого.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ken je hem?",
-      "ru": "Вы его знаете?",
+      "ru": "Ты его знаешь?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ik weet niet waar je het over hebt.",
-      "ru": "Я не знаю, о чем ты говоришь.",
+      "ru": "Я не понимаю, о чём ты.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2673,7 +2631,7 @@ export default {
     },
     {
       "nl": "Wat doen jullie hier?",
-      "ru": "Что ты здесь делаешь?",
+      "ru": "Что вы здесь делаете?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2685,25 +2643,25 @@ export default {
     },
     {
       "nl": "Ik denk van wel.",
-      "ru": "Я так думаю.",
+      "ru": "Думаю, да.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "En dat is?",
-      "ru": "И это?",
+      "ru": "И что это?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Geen sprake van.",
-      "ru": "Ни за что.",
+      "ru": "Ни в коем случае.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Het werkt.",
-      "ru": "Оно работает.",
+      "ru": "Работает.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2721,25 +2679,25 @@ export default {
     },
     {
       "nl": "Word wakker.",
-      "ru": "Проснуться.",
+      "ru": "Проснись.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Maak je niet druk.",
-      "ru": "Не волнуйся.",
+      "ru": "Не переживай.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Hoe ging het?",
-      "ru": "Как все прошло?",
+      "ru": "Как прошло?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ik ga mee.",
-      "ru": "Я иду.",
+      "ru": "Я пойду с вами.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2751,43 +2709,43 @@ export default {
     },
     {
       "nl": "O, god.",
-      "ru": "Боже мой.",
+      "ru": "О боже.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Wie zijn jullie?",
-      "ru": "Кто ты?",
+      "ru": "Кто вы?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Zullen we?",
-      "ru": "А не ___ ли нам?",
+      "ru": "Ну что, пойдём?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Dat is niet nodig.",
-      "ru": "В этом нет необходимости.",
+      "ru": "Это не нужно.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Tot kijk.",
-      "ru": "Увидимся тогда.",
+      "ru": "Пока.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Wat dan ook.",
-      "ru": "Что бы ни.",
+      "ru": "Что угодно.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Kan ik je helpen?",
-      "ru": "Я могу вам помочь?",
+      "ru": "Могу я тебе помочь?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2799,13 +2757,13 @@ export default {
     },
     {
       "nl": "Zo is het genoeg.",
-      "ru": "Этого достаточно.",
+      "ru": "Хватит.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Kom eens hier.",
-      "ru": "Идите сюда.",
+      "ru": "Иди-ка сюда.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2817,31 +2775,31 @@ export default {
     },
     {
       "nl": "Heel mooi.",
-      "ru": "Очень хорошо.",
+      "ru": "Очень красиво.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Wat nou?",
-      "ru": "Что теперь?",
+      "ru": "Ну и что?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ik red me wel.",
-      "ru": "Я буду в порядке.",
+      "ru": "Я справлюсь.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Is dat het?",
-      "ru": "Это все?",
+      "ru": "Это всё?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Vergeef me.",
-      "ru": "Простите меня.",
+      "ru": "Прости меня.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2853,7 +2811,7 @@ export default {
     },
     {
       "nl": "Nee, helemaal niet.",
-      "ru": "Нет, совсем нет.",
+      "ru": "Нет, вовсе нет.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2865,19 +2823,19 @@ export default {
     },
     {
       "nl": "Meen je dat nou?",
-      "ru": "Ты серьезно?",
+      "ru": "Ты серьёзно?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Laat vallen.",
-      "ru": "Уронить.",
+      "ru": "Брось.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Waarom zou ik?",
-      "ru": "Почему я должен?",
+      "ru": "С какой стати?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2889,7 +2847,7 @@ export default {
     },
     {
       "nl": "Ga je mee?",
-      "ru": "Ты придешь?",
+      "ru": "Пойдёшь со мной?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2901,13 +2859,13 @@ export default {
     },
     {
       "nl": "Ik kom zo.",
-      "ru": "Я буду тут же.",
+      "ru": "Я сейчас приду.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Ja, oké.",
-      "ru": "Да, окей.",
+      "ru": "Да, ладно.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2924,32 +2882,20 @@ export default {
       "theme": "frequent-phrases"
     },
     {
-      "nl": "Hou je bek.",
-      "ru": "Закрой свой рот.",
-      "level": "A2",
-      "theme": "frequent-phrases"
-    },
-    {
       "nl": "Ik doe mee.",
-      "ru": "Я внутри.",
-      "level": "A2",
-      "theme": "frequent-phrases"
-    },
-    {
-      "nl": "Donder op.",
-      "ru": "Гром вверх.",
+      "ru": "Я участвую.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Wat scheelt er?",
-      "ru": "В чем дело?",
+      "ru": "Что случилось?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
     {
       "nl": "Begrijp je me?",
-      "ru": "Вы понимаете меня?",
+      "ru": "Ты меня понимаешь?",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2967,7 +2913,7 @@ export default {
     },
     {
       "nl": "Je meent het.",
-      "ru": "Вы имеете это в виду.",
+      "ru": "Ты серьёзно.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -2985,7 +2931,7 @@ export default {
     },
     {
       "nl": "Dat wil ik niet.",
-      "ru": "Я не хочу этого.",
+      "ru": "Я этого не хочу.",
       "level": "A2",
       "theme": "frequent-phrases"
     },
@@ -3003,7 +2949,7 @@ export default {
     },
     {
       "nl": "Wat doen jullie?",
-      "ru": "Что ты делаешь?",
+      "ru": "Что вы делаете?",
       "level": "A2",
       "theme": "frequent-phrases"
     }

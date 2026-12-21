@@ -328,7 +328,7 @@ export default {
     },
     {
       "nl": "het judicium",
-      "ru": "судебная оценка диплома",
+      "ru": "итоговая оценка диплома (cum laude и т.п.)",
       "level": "B1",
       "theme": "education"
     },

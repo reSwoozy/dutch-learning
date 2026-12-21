@@ -1205,11 +1205,6 @@ export default [
     "level": "B1"
   },
   {
-    "nl": "de training",
-    "ru": "тренировка",
-    "level": "B1"
-  },
-  {
     "nl": "de wedstrijd",
     "ru": "соревнование, матч",
     "level": "B1"
@@ -1896,7 +1891,7 @@ export default [
   },
   {
     "nl": "verwerken",
-    "ru": "обрабатывать",
+    "ru": "обрабатывать; перерабатывать",
     "level": "B1"
   },
   {
@@ -2250,11 +2245,6 @@ export default [
     "level": "B1"
   },
   {
-    "nl": "verwerken",
-    "ru": "обрабатывать (данные)",
-    "level": "B1"
-  },
-  {
     "nl": "opslaan",
     "ru": "сохранять, хранить",
     "level": "B1"
@@ -2456,7 +2446,7 @@ export default [
   },
   {
     "nl": "onmogelijk",
-    "ru": "невозможный",
+    "ru": "невозможный; невозможно",
     "level": "B1"
   },
   {
@@ -2835,11 +2825,6 @@ export default [
     "level": "B1"
   },
   {
-    "nl": "onmogelijk",
-    "ru": "невозможно",
-    "level": "B1"
-  },
-  {
     "nl": "ongeveer",
     "ru": "примерно",
     "level": "B1"
@@ -2867,11 +2852,6 @@ export default [
   {
     "nl": "tamelijk",
     "ru": "довольно",
-    "level": "B1"
-  },
-  {
-    "nl": "redelijk",
-    "ru": "достаточно",
     "level": "B1"
   },
   {

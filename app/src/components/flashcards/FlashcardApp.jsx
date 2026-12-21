@@ -52,7 +52,7 @@ function FlashCard({ card, onRate }) {
   };
 
   return (
-    <div>
+    <>
       <div className="flashcard-container">
         <div
           className={`flashcard${flipped ? ' flipped' : ''}`}
@@ -105,11 +105,11 @@ function FlashCard({ card, onRate }) {
           <span className="srs-btn__hint">большой интервал</span>
         </button>
       </div>
-    </div>
+    </>
   );
 }
 
-function SessionView({ cards, onFinish, onRate }) {
+function SessionView({ cards, onFinish, onRate, title }) {
   const [idx, setIdx] = useState(0);
 
   const handleRate = (q) => {
@@ -122,13 +122,11 @@ function SessionView({ cards, onFinish, onRate }) {
   };
 
   return (
-    <div>
-      <div className="page-hero__meta" style={{ marginBottom: '.75rem' }}>
-        <span className="culture-pill culture-pill--muted">
-          {idx + 1} / {cards.length}
-        </span>
+    <div className="flashcard-session__body">
+      <div className="flashcard-session__progress">
+        <span>{title ? `${title} · ` : ''}{idx + 1} / {cards.length}</span>
       </div>
-      <div className="progress-bar" style={{ marginBottom: '1.5rem' }}>
+      <div className="progress-bar">
         <div className="progress-fill" style={{ width: `${((idx + 1) / cards.length) * 100}%` }} />
       </div>
       <FlashCard key={cards[idx].key || cards[idx].nl} card={cards[idx]} onRate={handleRate} />
@@ -137,6 +135,7 @@ function SessionView({ cards, onFinish, onRate }) {
 }
 
 const TIER_LABELS = {
+  frequent: 'Частые колоды',
   lessons: 'По урокам',
   core: 'Базовый словарь',
   extended: 'Расширенный словарь',
@@ -150,7 +149,7 @@ function levelMatches(setLevel, filter) {
   return (setLevel || '').toUpperCase() === filter.toUpperCase();
 }
 
-export default function FlashcardApp({ lang = 'ru', allLessons = [] }) {
+export default function FlashcardApp({ lang = 'ru', allLessons = [], totalWords = 0 }) {
   const user = useAuthStore((s) => s.user);
   const data = useProgressStore((s) => s.data);
 
@@ -187,7 +186,7 @@ export default function FlashcardApp({ lang = 'ru', allLessons = [] }) {
   }, [allSets, levelFilter, tierFilter]);
 
   const setsByTier = useMemo(() => {
-    const groups = { core: [], extended: [], themes: [], lessons: [] };
+    const groups = { frequent: [], core: [], extended: [], themes: [], lessons: [] };
     for (const s of filteredSets) {
       if (groups[s.tier]) groups[s.tier].push(s);
     }
@@ -376,11 +375,18 @@ export default function FlashcardApp({ lang = 'ru', allLessons = [] }) {
 
   if (screen === 'session' && session && !sessionDone && session.cards.length > 0) {
     return (
-      <div>
-        <button type="button" className="btn btn-secondary" onClick={backToHub} style={{ marginBottom: '1rem' }}>
-          &larr; К наборам
-        </button>
-        <SessionView cards={session.cards} onRate={handleRate} onFinish={() => setSessionDone(true)} />
+      <div className="flashcard-session">
+        <div className="flashcard-session__bar">
+          <button type="button" className="btn btn-secondary" onClick={backToHub}>
+            &larr; К наборам
+          </button>
+        </div>
+        <SessionView
+          cards={session.cards}
+          onRate={handleRate}
+          onFinish={() => setSessionDone(true)}
+          title={session.setId === 'review' ? 'Повторение' : (setById[session.setId]?.title || '')}
+        />
       </div>
     );
   }
@@ -469,6 +475,16 @@ export default function FlashcardApp({ lang = 'ru', allLessons = [] }) {
 
   return (
     <div>
+      <div className="page-hero">
+        <h1>Флеш-карточки</h1>
+        <p className="page-hero__summary">
+          Spaced Repetition System (SM-2). Выбери набор карточек для изучения.
+        </p>
+        <div className="page-hero__meta">
+          <span className="culture-pill culture-pill--muted">{totalWords} слов</span>
+        </div>
+      </div>
+
       <div
         className="card review-block"
         style={{
@@ -542,6 +558,7 @@ export default function FlashcardApp({ lang = 'ru', allLessons = [] }) {
             ['lessons', 'По урокам'],
             ['core', 'Базовый'],
             ['extended', 'Расширенный'],
+            ['frequent', 'Частые'],
             ['themes', 'Темы'],
           ].map(([val, label]) => (
             <button
@@ -561,7 +578,7 @@ export default function FlashcardApp({ lang = 'ru', allLessons = [] }) {
           <p style={{ color: 'var(--text-muted)' }}>Нет наборов под выбранный фильтр.</p>
         </div>
       ) : (
-        ['core', 'extended', 'themes', 'lessons'].map((tier) => {
+        ['frequent', 'core', 'extended', 'themes', 'lessons'].map((tier) => {
           const sets = setsByTier[tier];
           if (!sets.length) return null;
           return (

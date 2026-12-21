@@ -232,10 +232,10 @@ export default [
     "lesson": 23
   },
   {
-    "nl": "de diploma",
+    "nl": "het diploma",
     "ru": "диплом",
     "example": "Ik heb mijn diploma gehaald.",
-    "pronunciation": "də diˈploːmaː",
+    "pronunciation": "ɦət diˈploːmaː",
     "level": "A2",
     "lesson": 23
   }

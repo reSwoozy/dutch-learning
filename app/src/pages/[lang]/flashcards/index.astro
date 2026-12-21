@@ -20,15 +20,5 @@ const totalWords = vocabIndex.totalWords || 0;
 ---
 
 <MainLayout title="Карточки">
-  <div class="page-hero">
-    <h1>Флеш-карточки</h1>
-    <p class="page-hero__summary">
-      Spaced Repetition System (SM-2). Выбери набор карточек для изучения.
-    </p>
-    <div class="page-hero__meta">
-      <span class="culture-pill culture-pill--muted">{totalWords} слов</span>
-    </div>
-  </div>
-
-  <FlashcardApp client:load lang={lang} allLessons={lessonsForClient} />
+  <FlashcardApp client:load lang={lang} allLessons={lessonsForClient} totalWords={totalWords} />
 </MainLayout>
