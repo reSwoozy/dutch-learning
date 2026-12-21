@@ -1,13 +1,15 @@
 export default {
-  "totalWords": 5911,
+  "totalWords": 7411,
   "lessonsWordCount": 1667,
   "levels": {
-    "A1": 1051,
-    "A2": 1570,
+    "A1": 2051,
+    "A2": 2070,
     "B1": 1953,
     "B2": 1337
   },
   "themes": [
+    "frequent-words",
+    "frequent-phrases",
     "academic-b2",
     "collocations",
     "education",
@@ -442,6 +444,32 @@ export default {
       }
     ],
     "themes": [
+      {
+        "id": "themes-frequent-words",
+        "slug": "frequent-words",
+        "title": "Частые слова",
+        "level": "A1",
+        "tags": [
+          "частотные",
+          "субтитры",
+          "словарь"
+        ],
+        "wordCount": 1000,
+        "file": "themes/frequent-words.json"
+      },
+      {
+        "id": "themes-frequent-phrases",
+        "slug": "frequent-phrases",
+        "title": "Частые фразы",
+        "level": "A2",
+        "tags": [
+          "частотные",
+          "субтитры",
+          "фразы"
+        ],
+        "wordCount": 500,
+        "file": "themes/frequent-phrases.json"
+      },
       {
         "id": "themes-academic-b2",
         "slug": "academic-b2",
